@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'DIN 2014';
+}
+
+@font-face {
+  font-family: 'DIN 2014';
+  src: url('./assets/fonts/din-2014.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'DIN 2014';
+  src: url('./assets/fonts/din-2014-demi.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'DIN 2014';
+  src: url('./assets/fonts/DIN\ 2014-bold.otf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+}
+
+.swiper-guise .swiper-slide {
+  transition: opacity .25s ease;
+}
+.swiper-guise .swiper-slide-prev,
+.swiper-guise .swiper-slide-next {
+  opacity: 0.5;
+}
+.swiper-guise .swiper-slide-active {
+  opacity: 1;
+}
