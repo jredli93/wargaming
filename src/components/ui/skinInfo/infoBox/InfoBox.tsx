@@ -7,8 +7,14 @@ interface InfoBoxProps {
 export default function InfoBox({ imgSrc, title, description }: InfoBoxProps) {
   return (
     <div className="flex items-start gap-3">
-      <div className="mt-0.5 grid min-w-[15%] place-items-center">
-        <img src={imgSrc} alt={title} className="h-12 w-12 object-contain" />
+      <div className="size-12 shrink-0 grid place-items-center rounded">
+        <img
+          src={imgSrc}
+          alt={title}
+          className="max-w-full max-h-full object-contain"
+          width={48}
+          height={48}
+        />
       </div>
       <div>
         <h3 className="text-sm font-semibold text-white uppercase tracking-wide">

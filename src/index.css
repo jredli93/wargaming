@@ -6,6 +6,12 @@ body {
   font-family: 'DIN 2014';
 }
 
+@media (max-width: 768px) {
+  html {
+    font-size: 10px; /* smaller rem base on mobile */
+  }
+}
+
 @font-face {
   font-family: 'DIN 2014';
   src: url('./assets/fonts/din-2014.otf') format('opentype');

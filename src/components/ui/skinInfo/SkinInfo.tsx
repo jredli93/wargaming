@@ -33,7 +33,7 @@ function SkinInfo({
   const isCommanderRow = index === 0;
 
   return (
-    <div className="md:w-[50%] relative">
+    <div className="w-full md:w-[50%] relative">
       <div className="mx-auto w-full max-w-5xl md:py-12 md:pl-12">
         {showBio ? (
           <div className="text-white">

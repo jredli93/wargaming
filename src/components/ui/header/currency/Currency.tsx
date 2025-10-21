@@ -20,17 +20,14 @@ const Currency: React.FC<SvgIconProps> = ({
   className = '',
 }) => {
   return (
-    <div className="relative font-semibold mr-4 flex items-center">
-      {/* Number and Label */}
+    <div className="gap-[2px] relative font-semibold mr-4 flex items-center">
       <span className={color}>{number}</span>
       <span className={color}>{label}</span>
-
-      {/* Currency Icon */}
       <div className="relative z-0">
         <img
           src={src}
           alt={alt}
-          className={`h-4 translate-y-[-1px] relative z-0 ${className}`}
+          className={`h-8 md:h-4 translate-y-[-1px] relative z-0 ${className}`}
         />
         {notification && (
           <span

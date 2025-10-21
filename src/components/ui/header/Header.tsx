@@ -52,7 +52,7 @@ function Header() {
       </div>
 
       <div className="md:w-[60%] mt-4 md:mt-auto flex flex-col md:flex-row items-center ">
-        <div className="flex">
+        <div className="flex w-full md:w-auto justify-between md:justify-stretch">
           {currencies.map(c => (
             <Currency key={c.src} {...c} />
           ))}
